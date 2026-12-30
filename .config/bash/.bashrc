@@ -47,7 +47,7 @@ export XDG_CONFIG_HOME="$HOME/.config"
 # Starship
 export STARSHIP_CONFIG="$HOME/dotfiles/.config/starship/starship.toml"
 # Nvim look for configuration files in $XDG_CONFIG_HOME/$NVIM_APPNAME
-export NVIM_APPNAME="nvim-telescope"
+export NVIM_APPNAME="nvim"
 # Obsidian vault
 export VAULT="$HOME/notes/mynotes/logs-vault"
 # Obsidian General vault
@@ -84,6 +84,8 @@ alias nvim="/opt/nvim-linux-x86_64/bin/nvim"
 
 # tmux for temp sessions
 alias txnt="tmux new -s $(uuidgen | rg ^.*?- -o)"
+# name for temp folder
+alias tf="mkdir $(uuidgen | rg ^.*?- -o)"
 
 # alias pc="pnpm build && pnpm test && pnpm test:e2e && pnpm lint && pnpm check"
 alias pc="pnpm build && pnpm test && pnpm lint && pnpm check"

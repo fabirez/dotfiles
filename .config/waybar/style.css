@@ -63,16 +63,19 @@ tooltip {
 }
 
 /* Custom */
+/*
 #custom-archlinux_icon {
   font-size: 2rem;
   color: @foreground;
   padding-right: 2rem; padding-left: 0.75rem;
 }
+*/
 
 #custom-zeit.active,
 #custom-misu.active
 {
   color: @accent-fg;
+  padding-right: 2rem; padding-left: 0.75rem;
 }
 
 /* Utility */

@@ -7,7 +7,7 @@
   "passthrough": false,
   "gtk-layer-shell": true,
   "modules-left": [
-    "custom/archlinux_icon",
+    // "custom/archlinux_icon",
     // "hyprland/workspaces"
 		// "sway/workspaces"
     "custom/zeit",

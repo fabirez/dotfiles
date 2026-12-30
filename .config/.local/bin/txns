@@ -17,5 +17,6 @@ tmux send-keys -t "${TMUX_SESSION_NAME}:8" "cd 1Projects/ && nvim ."  C-m
 tmux send-keys -t "${TMUX_SESSION_NAME}:7" "cd     1Logs/ && nvim ."  C-m
 
 tmux send-keys -t "${TMUX_SESSION_NAME}:1" "cd ${GENERAL_VAULT} && nvim ." C-m
+tmux send-keys -t "${TMUX_SESSION_NAME}:2" "nvim ."  C-m
 
 tmux attach-session -t notes:1

@@ -128,7 +128,7 @@ bindsym $mod+Shift+Down move down
 bindsym $mod+Shift+Up move up
 bindsym $mod+Shift+Right move right
 
-bindsym $mod+z exec zeit end && notify-send "Ended tracking"
+# bindsym $mod+z exec zeit end && notify-send "Ended tracking"
 
 # ╔════════════════════════════════════════╗
 # ║ Workspaces                             ║
@@ -193,6 +193,9 @@ bindsym $mod+Shift+w move scratchpad
 # Show the next scratchpad window or hide the focused scratchpad window.
 # If there are multiple scratchpad windows, this command cycles through them.
 bindsym $mod+w scratchpad show
+
+# Kill waybar
+bindsym $mod+Ctrl+w exec pkill waybar
 
 mode "resize" {
 # left will shrink the containers width

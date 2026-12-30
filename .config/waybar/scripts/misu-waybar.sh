@@ -1,7 +1,7 @@
 #!/bin/sh
 
 MISU_BIN=${HOME}/code/node/misu/app.js
-statusOut=$(node $MISU_BIN --status)
+statusOut=$(node $MISU_BIN --status json)
 
 # {
 #   "isRunning": true,

@@ -5,16 +5,20 @@ return {
 		},
 		workspaces = {
 			{
-				name = "general",
-				path = "~/notes/mynotes/obsidian-vault",
-			},
-			{
 				name = "logs",
 				path = "~/notes/mynotes/logs-vault",
 			},
+			{
+				name = "general",
+				path = "~/notes/mynotes/obsidian-vault",
+			},
 		},
 		legacy_commands = false,
-
+		templates = {
+			folder = "9Templates",
+			date_format = "%Y-%m-%d-%a",
+			time_format = "%H:%M",
+		},
 		daily_notes = {
 			-- Optional, if you keep daily notes in a separate directory.
 			folder = "0Journal",
@@ -25,12 +29,21 @@ return {
 			-- Optional, default tags to add to each new daily note created.
 			default_tags = { "daily-notes" },
 			-- Optional, if you want to automatically insert a template from your template directory like 'daily.md'
-			template = nil,
+			template = "daily.md",
 		},
-
 		-- Optional, set the log level for obsidian.nvim. This is an integer corresponding to one of the log
 		-- levels defined by "vim.log.levels.*".
 		log_level = vim.log.levels.INFO,
+
+		note_id_func = function(title)
+			-- If there is already a title do notghin
+			if title ~= nil and title ~= "" then
+				return title
+			else
+				-- Otherwise use the date
+				return tostring(os.date("%Y-%m-%d"))
+			end
+		end,
 
 		picker = {
 			-- Set your preferred picker. Can be one of 'telescope.nvim', 'fzf-lua', or 'mini.pick'.
